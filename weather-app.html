@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard - Tamil Nadu</title>
+  <link rel="stylesheet" href="weather-style.css">
+</head>
+<body>
+
+  <div class="weather-card-container">
+    <!-- Search -->
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Enter city..." list="cityList">
+      <datalist id="cityList"></datalist>
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <!-- Main Weather -->
+    <div class="main-weather">
+      <div class="city-row">
+        <h2 class="city-name" id="cityName">--</h2>
+        <p class="weather-condition" id="condition">---</p>
+      </div>
+      <div class="temp-row">
+        <h1 class="temperature" id="temperature">--</h1>
+        <div class="weather-icon" id="weatherIcon">☀️</div>
+      </div>
+    </div>
+
+    <!-- Info Cards -->
+    <div class="additional-info">
+      <div class="info-card">
+        <div class="icon">💧</div>
+        <div class="value" id="humidity">--%</div>
+        <div class="label">Humidity</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">💨</div>
+        <div class="value" id="wind">-- km/h</div>
+        <div class="label">Wind Speed</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">🌅</div>
+        <div class="value" id="sunrise">--</div>
+        <div class="label">Sunrise</div>
+      </div>
+      <div class="info-card">
+        <div class="icon">🌇</div>
+        <div class="value" id="sunset">--</div>
+        <div class="label">Sunset</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="weather.js"></script>
+</body>
+</html>

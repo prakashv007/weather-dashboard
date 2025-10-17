@@ -1,0 +1,108 @@
+:root {
+  --primary-blue: #4a90e2;
+  --sunny: linear-gradient(135deg, #fceabb, #f8b500);
+  --rainy: linear-gradient(135deg, #2c3e50, #3498db);
+  --cloudy: linear-gradient(135deg, #bdc3c7, #2c3e50);
+  --mist: linear-gradient(135deg, #757f9a, #d7dde8);
+  --night: linear-gradient(135deg, #141e30, #243b55);
+
+  --white: #ffffff;
+  --text-dark: #2c3e50;
+  --shadow-card: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--sunny);
+  transition: background 1s ease-in-out;
+}
+
+/* Container */
+.weather-card-container {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+  padding: 25px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+/* Search */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 50px;
+  background: var(--white);
+  box-shadow: var(--shadow-card);
+  font-size: 15px;
+  width: 220px;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 50px;
+  background: var(--primary-blue);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #3a7bd5;
+}
+
+/* Weather */
+.city-name {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.weather-condition {
+  font-size: 16px;
+  color: #555;
+}
+
+.temp-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.temperature {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.weather-icon {
+  font-size: 60px;
+}
+
+/* Info Cards */
+.additional-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.info-card {
+  background: var(--white);
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: var(--shadow-card);
+}
